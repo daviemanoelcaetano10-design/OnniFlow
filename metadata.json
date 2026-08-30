@@ -1,0 +1,6 @@
+{
+  "name": "OnniFlow",
+  "description": "Navegador web moderno com bloqueador de anúncios, assistente IA Gemini, pesquisa e download de imagens e arquivos, e personalização completa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
